@@ -1,0 +1,3 @@
+In this lab 2, I learned how an Android app connects the screen design (XML) with the activity file (Java). In activity_main.xml, I created the user interface using a RelativeLayout and a vertical LinearLayout, including an image, text instructions, and input fields for name and password. This helped me understand how layout components and IDs are used to build a simple form screen.
+
+In MainActivity.java, I learned how to load the XML layout using setContentView() and how to support a better full-screen view using Edge-to-Edge and WindowInsets. Even though this version does not include button actions yet, it gave me a clear understanding of the basic structure of an Android app and how the Activity manages the UI. 

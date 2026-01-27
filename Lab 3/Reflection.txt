@@ -1,0 +1,1 @@
+This lab 3 helped me understand how an Android application is built by connecting the user interface with Java code. Using activity_main.xml, I designed the layout with text, images, and input fields, which improved my understanding of how XML is used to create app screens. In MainActivity.java, I learned how to load the layout and manage the screen using the Activity class.

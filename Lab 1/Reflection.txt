@@ -1,0 +1,1 @@
+This lab helped me understand how Android applications work by connecting the user interface with Java code. I learned how to design the layout using XML and link it to MainActivity.java to handle user input and actions. Overall, this activity improved my understanding of Android app structure and increased my confidence in developing simple mobile applications.
